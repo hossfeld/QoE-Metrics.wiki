@@ -5,12 +5,12 @@ While Quality of Experience (QoE) has advanced very significantly as a field in 
 In this GIT repository [2], we provide a Matlab implementation of those QoE metrics. A definition of the QoE metrics can be found in [1], a detailed formal in [3].
 
 References
-* [1] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller 
-"QoE Beyond the MOS: An In-Depth Look at QoE via Better Metrics and their Relation to MOS"
+* [1] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller. 
+"QoE Beyond the MOS: An In-Depth Look at QoE via Better Metrics and their Relation to MOS".
 Springer Quality and User Experience Journal, ISSN: 2366-0147 (electronic version)
 * [2] https://github.com/hossfeld/QoE-Metrics.git
-* [3] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller 
-"Formal Definition of QoE Metrics"
-Arxiv cs.MM
+* [3] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller.
+"Formal Definition of QoE Metrics".
+Arxiv arXiv:1607.00321 [cs.MM]. Online: http://arxiv.org/abs/1607.00321
 
 
