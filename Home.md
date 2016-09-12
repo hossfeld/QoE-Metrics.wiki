@@ -6,7 +6,7 @@ In this GIT repository [2], we provide a Matlab implementation of those QoE metr
 
 References
 * [1] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller. ["QoE Beyond the MOS: An In-Depth Look at QoE via Better Metrics and their Relation to MOS".](http://link.springer.com/article/10.1007/s41233-016-0002-1)
-Springer Quality and User Experience Journal, ISSN: 2366-0147 (electronic version), DOI: 10.1007/s41233-016-0002-1, September 2016, [author version](https://github.com/hossfeld/QoE-Metrics/blob/master/QoE-Beyond-the-MOS.pdf)
+Springer Quality and User Experience Journal, ISSN: 2366-0147 (electronic version), September 2016, DOI: 10.1007/s41233-016-0002-1, [author version](https://github.com/hossfeld/QoE-Metrics/blob/master/QoE-Beyond-the-MOS.pdf)
 * [2] https://github.com/hossfeld/QoE-Metrics.git
 * [3] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller.
 "Formal Definition of QoE Metrics".
