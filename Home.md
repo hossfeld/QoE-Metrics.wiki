@@ -4,7 +4,19 @@ While Quality of Experience (QoE) has advanced very significantly as a field in 
 
 In this GIT repository [2], we provide a Matlab implementation of those QoE metrics. A definition of the QoE metrics can be found in [1], a detailed formal in [3].
 
-References
+### Metrics for analyzing subjective user studies
+* **MOS**: average user rating for one test condition
+* **SOS**: user diversity for that test condition
+* **SOS parameter a**: describes then the distribution of opinion scores for any given MOS value. Thus, the SOS parameter allows to model the entire distribution and then to derive measures such as quantiles. SOS parameter is scale independent
+* **Entropy**: the uncertainty of the measurement system and the unpredictability of individual user ratings
+* **Theta-Acceptability**: probability that the opinion score is above a certain threshold
+* **%GoB**: the percentage of users rating Good-or-Better (%GoB)
+* **%PoW**: the percentage of users rating Poor-or-Worse (%PoW) 
+* **Quantile**: user rating of fraction of (satisfied, dissatfied)
+* **Probability distribution**: complete information about the randomness in the opinion
+ score.
+
+### References
 * [1] Tobias Hoßfeld, Poul E. Heegaard, Martín Varela, Sebastian Möller. ["QoE Beyond the MOS: An In-Depth Look at QoE via Better Metrics and their Relation to MOS".](http://link.springer.com/article/10.1007/s41233-016-0002-1)
 Springer Quality and User Experience Journal, ISSN: 2366-0147 (electronic version), September 2016, DOI: 10.1007/s41233-016-0002-1, [author version](https://github.com/hossfeld/QoE-Metrics/blob/master/QoE-Beyond-the-MOS.pdf)
 * [2] https://github.com/hossfeld/QoE-Metrics.git
